@@ -14,7 +14,6 @@ const firebaseConfig = {
   appId:             import.meta.env.VITE_FIREBASE_APP_ID,
 }
 
-// Initialise the Firebase app (singleton — safe to import from anywhere)
 const app  = initializeApp(firebaseConfig)
 
 /** Firestore database instance */
